@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#182c25" />
+    <meta name="description" content="Сантехника и строительные материалы для дома и ремонта. Поможем подобрать нужное и подскажем по наличию." />
+    <title>Магазин сантехники и стройматериалов</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="На главную">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 3.5C13.5 10 8 15.1 8 21.5a10 10 0 0 0 20 0C28 15.1 22.5 10 18 3.5Z"/><path d="M13.5 22.5a4.6 4.6 0 0 0 4.6 4.6"/></svg></span>
+          <span class="brand-copy"><strong data-config="name">Магазин</strong><small>РЕМОНТ БЕЗ БЕГОТНИ</small></span>
+        </a>
+        <span class="topbar-note">Всё нужное для ремонта — без квеста по городу</span>
+        <nav class="nav" id="site-menu" aria-label="Основная навигация"><a href="#catalog">Ассортимент</a><a href="#contacts">Как добраться</a><a data-link="avito" href="#" target="_blank" rel="noreferrer">Авито ↗</a><a class="mobile-nav-phone" data-link="phone" data-config="phone" href="#">Позвонить</a></nav>
+        <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Тема</span></button>
+        <a class="top-phone" data-link="phone" href="#"><span class="phone-icon">↗</span><span data-config="phone"></span></a>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="site-menu" aria-expanded="false"><span></span><span></span></button>
+      </header>
+      <main id="home">
+        <section class="showcase" id="catalog">
+          <div class="showcase-inner">
+            <div class="showcase-kicker"><span></span> ДЛЯ ДОМА, РЕМОНТА И СТРОЙКИ</div>
+            <h1>Окна ПВХ — и всё,<br><em>чтобы ремонт не встал</em></h1>
+            <p class="showcase-lead">Сантехника и стройматериалы в одном месте. Заезжай — подскажем, что подойдёт, и поможем найти нужное.</p>
+            <div class="showcase-content">
+              <figure class="showcase-window reveal">
+                <img src="./images/products/okna-pvh.jpg" data-fallback="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Окна ПВХ" />
+                <figcaption><span>ОКНА ПВХ</span><span>ДЛЯ ДОМА И ДАЧИ</span></figcaption>
+              </figure>
+              <div class="showcase-assortment reveal">
+                <div class="eyebrow eyebrow-dark"><span></span> А ЕЩЁ У НАС ЕСТЬ</div>
+                <h2>Для ремонта<br><em>и дома</em></h2>
+                <ul class="assortment-list">
+                  <li><span>01</span>Сантехника</li>
+                  <li><span>02</span>Лаки и краски</li>
+                  <li><span>03</span>Смеси</li>
+                  <li><span>04</span>Отделочные материалы</li>
+                  <li><span>05</span>Инструмент</li>
+                  <li><span>06</span>Фаянс</li>
+                  <li><span>07</span>Вентиляция</li>
+                  <li><span>08</span>Канализация</li>
+                  <li><span>09</span>Трубы</li>
+                  <li><span>10</span>Системы очистки воды</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <svg class="showcase-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 49C130 5 190 94 330 58S520 24 650 58s180 9 300-22 157 55 250 21 154-29 240 4v39H0Z"/></svg>
+        </section>
+        <section class="location" id="contacts">
+          <div class="location-inner">
+            <div class="location-heading reveal"><div class="eyebrow eyebrow-dark"><span></span> МЫ ЗДЕСЬ</div><h2>Заезжай —<br><em>покажем и подскажем.</em></h2><p>Ремонт и так любит сюрпризы. С нужными материалами поможем разобраться заранее.</p></div>
+            <div class="location-grid">
+              <div class="location-card reveal">
+                <div class="location-item"><span class="contact-label">АДРЕС МАГАЗИНА</span><strong data-config="address"></strong><span class="row-note">Тамбов, Астраханская улица</span></div>
+                <div class="location-item"><span class="contact-label">РЕЖИМ РАБОТЫ</span><strong data-config="hours"></strong></div>
+                <a class="button button-dark route-button" data-link="route" href="#" target="_blank" rel="noreferrer">Построить маршрут <span>↗</span></a>
+                <div class="location-phone"><span class="contact-label">ЕСТЬ ВОПРОС? ЗВОНИ</span><a data-link="phone" href="#" data-config="phone"></a></div>
+                <a class="avito-link" data-link="avito" href="#" target="_blank" rel="noreferrer"><span class="avito-mark">A</span><span><small>СМОТРИ ОБЪЯВЛЕНИЯ</small><strong>Мы на Авито</strong></span><b>↗</b></a>
+              </div>
+              <div class="map-card reveal">
+                <iframe id="store-map" title="Карта магазина Вавилон-Строй в Тамбове" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                <a class="map-open" data-link="maps" href="#" target="_blank" rel="noreferrer"><span>Открыть Яндекс Карты</span><b>↗</b></a>
+              </div>
+            </div>
+            <p class="location-signoff">Приходи с вопросом — уйдёшь с решением.<span>Ну или хотя бы с правильной трубой.</span></p>
+          </div>
+        </section>
+      </main>
+      <footer class="footer"><a class="brand brand-footer" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 3.5C13.5 10 8 15.1 8 21.5a10 10 0 0 0 20 0C28 15.1 22.5 10 18 3.5Z"/><path d="M13.5 22.5a4.6 4.6 0 0 0 4.6 4.6"/></svg></span><span class="brand-copy"><strong data-config="name">Магазин</strong><small>РЕМОНТ БЕЗ БЕГОТНИ</small></span></a><span>Для дома. Для дела. По-соседски.</span><a href="#home" class="back-top">НАВЕРХ ↑</a></footer>
+    </div>
+    <script src="./config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
